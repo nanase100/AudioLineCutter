@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "AudioLineCutter": {
+      "commandName": "Project",
+      "workingDirectory": "D:\\like\\tool\\AudioLineCutter"
+    }
+  }
+}
